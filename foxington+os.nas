@@ -13,6 +13,8 @@
     gui hotbar false
     gui crosshair false
 
+    msg https://github.com/colebohte/foxOS
+
     msg Starting kernel...
     call #kernel.init
 quit
