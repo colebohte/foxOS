@@ -1,5 +1,30 @@
 // Operating System written in Not Awesome Script
 
+#license
+    msg This program is free software: you can redistribute it and/or modify
+    msg it under the terms of the GNU General Public License as published by
+    msg the Free Software Foundation, either version 3 of the License, or
+    msg (at your option) any later version.
+    msg 
+    msg This program is distributed in the hope that it will be useful,
+    msg but WITHOUT ANY WARRANTY; without even the implied warranty of
+    msg MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    msg GNU General Public License for more details.
+    msg 
+    msg You should have received a copy of the GNU General Public License
+    msg along with this program.  If not, see <https://www.gnu.org/licenses/>.
+quit
+
+#licenseconditions
+    msg You may redistribute copies of the software under the terms of the GNU General Public License.
+    msg You may modify your copy or copies of the software or any portion of it, thus forming a work based on the software, and copy and distribute such modifications or work under the terms of the GNU General Public License.
+    msg You may copy and distribute the software (or a portion or derivative of it, under the terms of the GNU General Public License) in object code or executable form under the terms of Sections 4 and 5 of the GNU General Public License.
+    msg You may not copy, modify, sublicense, or distribute the software except as expressly provided under this license.
+    msg Any attempt otherwise to copy, modify, sublicense or distribute the software is void, and will automatically terminate your rights under this license.
+    msg
+    msg You are not required to accept this license, since you have not signed it. However, nothing else grants you permission to modify or distribute the software or its derivative works. These actions are prohibited by law if you do not accept this license. Therefore, by modifying or distributing the software (and its derivative works), you indicate your acceptance of this license to do so, and all its terms and conditions for copying, distributing or modifying the software or works based on it.
+quit
+
 #onJoin
     msg Please wait...
     delay 500
@@ -57,7 +82,7 @@ quit
 quit
 
 
-
+// --- Kernel Start Sequence ---
 
 #kernel.init
     msg %7************
