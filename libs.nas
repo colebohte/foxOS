@@ -1,3 +1,5 @@
+using allow_include
+
 // --- Print Library ---
 
 #printf
