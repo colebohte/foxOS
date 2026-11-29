@@ -1,3 +1,5 @@
+include os/foxington+libs
+
 // Operating System written in Not Awesome Script
 
 #license
