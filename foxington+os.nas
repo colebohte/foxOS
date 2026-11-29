@@ -14,6 +14,7 @@
     gui crosshair false
 
     msg https://github.com/colebohte/foxOS
+    msg This program comes with ABSOLUTELY NO WARRANTY; for details type `/input license'. This is free software, and you are welcome to redistribute it under certain conditions; type `/input licenseconditions' for details.
 
     msg Starting kernel...
     call #kernel.init
