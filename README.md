@@ -1,5 +1,5 @@
 # foxOS
-An OS written in Not Awesome Script for ClassiCube
+An OS written in [Not Awesome Script](https://github.com/NotAwesome2/Not-Awesome-Script) for MCGalaxy
 
 ## Installation
 1. Log into a [Not Awesome Script](https://github.com/NotAwesome2/Not-Awesome-Script) compatible MCGalaxy ClassiCube server
