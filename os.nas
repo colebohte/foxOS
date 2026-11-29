@@ -1,4 +1,5 @@
 include os/foxington+libs
+// ^^^^^^^^^^^^^^^^^^^^^^ This is specific to Not Awesome 2
 
 // Operating System written in Not Awesome Script
 
