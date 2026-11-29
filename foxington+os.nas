@@ -82,7 +82,7 @@ quit
 quit
 
 
-// --- Kernel Start Sequence ---
+// === Kernel Start Sequence ===
 
 #kernel.init
     msg %7************
