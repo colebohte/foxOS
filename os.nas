@@ -62,5 +62,5 @@ quit
 quit
 
 #input
-    call {runArg1}|{runArg2}
+    call #{runArg1}|{runArg2}
 quit
