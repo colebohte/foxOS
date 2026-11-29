@@ -1,5 +1,6 @@
 include os/foxington+oslibs
-// ^^^^^^^^^^^^^^^^^^^^^^ This is specific to Not Awesome 2
+// Line above is specific to Not Awesome 2
+// Change it to the name of the overseer map you are using if you are using another server
 
 // Operating System written in Not Awesome Script
 
